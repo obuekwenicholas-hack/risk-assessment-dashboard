@@ -1,0 +1,21 @@
+Risk_ID,Risk_Name,Category,Likelihood,Impact,Risk_Owner,Mitigation,Mitigation_Effectiveness,Status
+R001,Phishing Attack,Cybersecurity,5,5,Security Team,Security awareness training and email filtering,0.6,In Progress
+R002,Ransomware Infection,Cybersecurity,4,5,Security Team,Endpoint detection and backups,0.7,In Progress
+R003,Unauthorized Access,Cybersecurity,4,4,IAM Team,MFA and least privilege access,0.75,Mitigated
+R004,Cloud Misconfiguration,Cybersecurity,3,5,Cloud Team,Cloud security posture reviews,0.5,Open
+R005,Insider Threat,Cybersecurity,3,4,Security Team,User activity monitoring,0.45,Open
+R006,System Downtime,Operational,4,4,IT Operations,Disaster recovery plan,0.65,In Progress
+R007,Data Backup Failure,Operational,3,5,IT Operations,Automated backup testing,0.7,Mitigated
+R008,Process Failure,Operational,3,3,Operations Team,Documented procedures and QA checks,0.5,Open
+R009,Regulatory Noncompliance,Regulatory,4,5,Compliance Team,Quarterly compliance reviews,0.6,In Progress
+R010,Audit Evidence Missing,Regulatory,3,4,GRC Team,Centralized evidence repository,0.55,Open
+R011,Privacy Policy Gap,Regulatory,3,3,Legal Team,Annual privacy policy review,0.6,In Progress
+R012,Vendor Data Breach,Vendor,4,5,Vendor Risk Team,Vendor security assessments,0.5,Open
+R013,Third-Party Outage,Vendor,3,4,Vendor Risk Team,SLA monitoring and backup vendor plan,0.45,Open
+R014,Weak Vendor Controls,Vendor,4,4,Vendor Risk Team,SOC 2 review and remediation tracking,0.6,In Progress
+R015,Office Access Breach,Physical,2,4,Facilities Team,Badge access and visitor logs,0.7,Mitigated
+R016,Lost Company Laptop,Physical,3,4,IT Asset Team,Full disk encryption and MDM,0.8,Mitigated
+R017,Natural Disaster,Physical,2,5,Business Continuity Team,Business continuity plan,0.5,Open
+R018,Payment Processing Failure,Operational,3,5,Payments Team,Transaction monitoring and failover process,0.55,In Progress
+R019,Customer Data Exposure,Cybersecurity,4,5,Data Protection Team,DLP monitoring and access reviews,0.65,In Progress
+R020,Policy Exception Not Reviewed,Regulatory,3,3,GRC Team,Exception review workflow,0.5,Open
